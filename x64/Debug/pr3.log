@@ -1,0 +1,28 @@
+﻿  pr3.cpp
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(138,43): warning C4244: аргумент: преобразование "double" в "_Ty", возможна потеря данных
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(138,43): warning C4244:         with
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(138,43): warning C4244:         [
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(138,43): warning C4244:             _Ty=int
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(138,43): warning C4244:         ]
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(148,28): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(149,66): warning C4244: +=: преобразование "double" в "_Ty", возможна потеря данных
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(149,66): warning C4244:         with
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(149,66): warning C4244:         [
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(149,66): warning C4244:             _Ty=int
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(149,66): warning C4244:         ]
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(150,57): warning C4244: +=: преобразование "double" в "_Ty", возможна потеря данных
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(150,57): warning C4244:         with
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(150,57): warning C4244:         [
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(150,57): warning C4244:             _Ty=int
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(150,57): warning C4244:         ]
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(155,43): warning C4244: =: преобразование "double" в "_Ty", возможна потеря данных
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(155,43): warning C4244:         with
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(155,43): warning C4244:         [
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(155,43): warning C4244:             _Ty=int
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(155,43): warning C4244:         ]
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(158,47): warning C4244: =: преобразование "double" в "_Ty", возможна потеря данных
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(158,47): warning C4244:         with
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(158,47): warning C4244:         [
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(158,47): warning C4244:             _Ty=int
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(158,47): warning C4244:         ]
+  pr3.vcxproj -> C:\Users\Asus\source\repos\pr3\x64\Debug\pr3.exe

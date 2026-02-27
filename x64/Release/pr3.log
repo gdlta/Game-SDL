@@ -1,0 +1,28 @@
+﻿  pr3.cpp
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(304,43): warning C4244: аргумент: преобразование "_Ty" в "int", возможна потеря данных
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(304,43): warning C4244:         with
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(304,43): warning C4244:         [
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(304,43): warning C4244:             _Ty=double
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(304,43): warning C4244:         ]
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(304,28): warning C4244: аргумент: преобразование "_Ty" в "int", возможна потеря данных
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(304,28): warning C4244:         with
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(304,28): warning C4244:         [
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(304,28): warning C4244:             _Ty=double
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(304,28): warning C4244:         ]
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(305,16): warning C4244: инициализация: преобразование "_Ty" в "int", возможна потеря данных
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(305,16): warning C4244:         with
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(305,16): warning C4244:         [
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(305,16): warning C4244:             _Ty=double
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(305,16): warning C4244:         ]
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(306,16): warning C4244: инициализация: преобразование "_Ty" в "int", возможна потеря данных
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(306,16): warning C4244:         with
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(306,16): warning C4244:         [
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(306,16): warning C4244:             _Ty=double
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(306,16): warning C4244:         ]
+C:\Users\Asus\source\repos\pr3\pr3\pr3.cpp(330,16): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Создание кода
+  0 of 198 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  pr3.vcxproj -> C:\Users\Asus\source\repos\pr3\x64\Release\pr3.exe
